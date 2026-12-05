@@ -376,3 +376,127 @@ footer {
     padding-right: 7%;
   }
 }
+
+/* Contact page */
+
+.contact-layout {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 70px;
+  padding: 65px 12% 85px;
+  border-top: 1px solid var(--border);
+}
+
+.contact-information h2,
+.privacy-section h2 {
+  font-family: Georgia, serif;
+  font-size: clamp(30px, 4vw, 42px);
+  line-height: 1.2;
+  font-weight: normal;
+  margin: 15px 0 20px;
+}
+
+.contact-information > p:not(.eyebrow) {
+  max-width: 420px;
+}
+
+.contact-reminder {
+  margin-top: 35px;
+  padding-left: 16px;
+  border-left: 2px solid var(--terracotta);
+  font-size: 13px;
+}
+
+.enquiry-form {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-field label,
+.consent-field label {
+  font-size: 14px;
+}
+
+.form-field input,
+.form-field select,
+.form-field textarea {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid var(--border);
+  border-radius: 0;
+  background: #FBF9F4;
+  color: var(--ink);
+  font: inherit;
+}
+
+.form-field input:focus,
+.form-field select:focus,
+.form-field textarea:focus {
+  outline: 2px solid var(--terracotta);
+  outline-offset: 2px;
+}
+
+.form-field textarea {
+  resize: vertical;
+}
+
+.consent-field {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.consent-field input {
+  margin-top: 5px;
+  accent-color: var(--terracotta);
+}
+
+.enquiry-form button {
+  align-self: flex-start;
+  padding: 14px 22px;
+  border: 0;
+  background: var(--ink);
+  color: var(--paper);
+  font: inherit;
+  cursor: pointer;
+}
+
+.enquiry-form button:hover {
+  background: var(--terracotta);
+}
+
+.form-note {
+  font-size: 12px;
+  color: #68645B;
+  margin-top: -10px;
+}
+
+.privacy-section {
+  padding: 65px 12%;
+  background: #EAE3D6;
+}
+
+.privacy-section p:not(.eyebrow) {
+  max-width: 720px;
+}
+
+@media (max-width: 750px) {
+  .contact-layout {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    padding-left: 7%;
+    padding-right: 7%;
+  }
+
+  .privacy-section {
+    padding-left: 7%;
+    padding-right: 7%;
+  }
+}
