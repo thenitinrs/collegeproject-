@@ -1,0 +1,158 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact tea is tea. with a book enquiry or reading-circle registration interest.">
+  <title>Write to Us | tea is tea.</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <a class="brand" href="index.html">tea is tea.</a>
+
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">Our Story</a>
+      <a href="books.html">Bookshelf</a>
+      <a href="summer.html">Reading Room</a>
+      <a href="contact.html" aria-current="page">Write to Us</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-intro">
+      <p class="eyebrow">LET'S START A CONVERSATION</p>
+      <h1>We'd love to<br><em>hear from you.</em></h1>
+      <p>
+        Looking for a book, interested in a reading circle
+        or simply want to say hello? Leave us a message.
+      </p>
+    </section>
+
+    <section class="contact-layout">
+      <div class="contact-information">
+        <p class="eyebrow">A NOTE BEFORE YOU WRITE</p>
+        <h2>Every good conversation starts somewhere.</h2>
+        <p>
+          Use the form to tell us what you are looking for.
+          You can ask about a book or register your interest
+          in the proposed community reading circles.
+        </p>
+
+        <p class="contact-reminder">
+          This is a student website concept. The form is
+          designed for demonstration and should not be used
+          to submit sensitive personal information.
+        </p>
+      </div>
+
+      <form
+        class="enquiry-form"
+        name="bookshop-enquiry"
+        method="POST"
+        action="thank-you.html"
+        data-netlify="true"
+      >
+        <input type="hidden" name="form-name" value="bookshop-enquiry">
+
+        <div class="form-field">
+          <label for="visitor-name">Your name</label>
+          <input
+            type="text"
+            id="visitor-name"
+            name="name"
+            autocomplete="name"
+            required
+          >
+        </div>
+
+        <div class="form-field">
+          <label for="visitor-email">Email address</label>
+          <input
+            type="email"
+            id="visitor-email"
+            name="email"
+            autocomplete="email"
+            required
+          >
+        </div>
+
+        <div class="form-field">
+          <label for="enquiry-type">What would you like to ask about?</label>
+          <select id="enquiry-type" name="enquiry-type" required>
+            <option value="">Choose an option</option>
+            <option value="Book enquiry">A book enquiry</option>
+            <option value="Reading circle">Reading circle registration</option>
+            <option value="General message">Something else</option>
+          </select>
+        </div>
+
+        <div class="form-field">
+          <label for="book-title">Book title (if applicable)</label>
+          <input
+            type="text"
+            id="book-title"
+            name="book-title"
+          >
+        </div>
+
+        <div class="form-field">
+          <label for="visitor-message">Your message</label>
+          <textarea
+            id="visitor-message"
+            name="message"
+            rows="5"
+            required
+          ></textarea>
+        </div>
+
+        <div class="consent-field">
+          <input
+            type="checkbox"
+            id="privacy-consent"
+            name="privacy-consent"
+            value="Agreed"
+            required
+          >
+          <label for="privacy-consent">
+            I understand that my details will be used only
+            to respond to this enquiry.
+          </label>
+        </div>
+
+        <button type="submit">Send your message →</button>
+
+        <p class="form-note">
+          Please do not include passwords, financial details
+          or other sensitive information.
+        </p>
+      </form>
+    </section>
+
+    <section class="privacy-section">
+      <p class="eyebrow">YOUR PRIVACY MATTERS</p>
+      <h2>A small privacy promise.</h2>
+      <p>
+        The information entered in this demonstration form
+        is intended only for responding to the enquiry.
+        It should not be used for advertising or shared
+        with unrelated third parties.
+      </p>
+      <p>
+        This is a proposed website concept. Before collecting
+        real enquiries, the organisation would need to decide
+        how information is stored, who can access it and
+        when it is deleted.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>tea is tea. · Delhi</p>
+    <p>ITS207 T3 2026 – [Your Student ID]</p>
+  </footer>
+</body>
+</html>
