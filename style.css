@@ -1,0 +1,133 @@
+
+/* Tea is Tea — design foundations */
+
+:root {
+    --paper: #F5F1E8;
+    --ink: #292720;
+    --terracotta: #A34F37;
+    --olive: #777B60;
+    --border: #D8D0C2;
+}
+
+/* Page foundation */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: var(--paper);
+    color: var(--ink);
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+}
+
+/* Brand */
+
+.brand {
+    font-family: Georgia, serif;
+    font-size: 28px;
+    font-weight: bold;
+    color: var(--ink);
+    text-decoration: none;
+}
+
+/* Navigation */
+
+header {
+    padding: 24px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid var(--border);
+}
+
+nav {
+    display: flex;
+    gap: 22px;
+}
+
+nav a {
+    color: var(--ink);
+    text-decoration: none;
+    font-size: 14px;
+}
+
+/* Main introduction */
+
+.introduction {
+    padding: 100px 12%;
+}
+
+.eyebrow {
+    color: var(--terracotta);
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+h1, h2, h3 {
+    font-family: Georgia, serif;
+    font-weight: normal;
+}
+
+.introduction h1 {
+    font-size: clamp(42px, 7vw, 76px);
+    line-height: 1.15;
+}
+
+.introduction h1 em {
+    color: var(--terracotta);
+}
+
+/* Content sections */
+
+.bookshelf,
+.reading-circle {
+    padding: 70px 12%;
+    border-top: 1px solid var(--border);
+}
+
+.bookshelf article {
+    padding: 18px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.reading-circle {
+    background-color: #EAE3D6;
+}
+
+/* Footer */
+
+footer {
+    padding: 25px 7%;
+    border-top: 1px solid var(--border);
+    font-size: 12px;
+}
+
+/* Small-screen adjustments */
+
+@media (max-width: 650px) {
+
+    header {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .introduction,
+    .bookshelf,
+    .reading-circle {
+        padding: 55px 7%;
+    }
+
+    footer {
+        padding: 25px 7%;
+    }
+}
