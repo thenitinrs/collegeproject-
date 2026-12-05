@@ -500,3 +500,25 @@ footer {
     padding-right: 7%;
   }
 }
+
+/* Form confirmation page */
+
+.thank-you {
+  min-height: 65vh;
+  padding: 100px 12%;
+}
+
+.thank-you h1 {
+  font-size: clamp(45px, 7vw, 76px);
+  line-height: 1.15;
+}
+
+.thank-you h1 em {
+  color: var(--terracotta);
+}
+
+@media (max-width: 650px) {
+  .thank-you {
+    padding: 75px 7%;
+  }
+}
