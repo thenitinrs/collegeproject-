@@ -1,6 +1,4 @@
 
-/* Tea is Tea — design foundations */
-
 :root {
     --paper: #F5F1E8;
     --ink: #292720;
@@ -130,4 +128,97 @@ footer {
     footer {
         padding: 25px 7%;
     }
+}
+
+/* Bookshelf page */
+
+.page-intro {
+  padding: 85px 12% 65px;
+  max-width: 950px;
+}
+
+.page-intro h1 {
+  font-size: clamp(48px, 7vw, 78px);
+  line-height: 1.12;
+  margin: 20px 0;
+}
+
+.page-intro h1 em {
+  color: var(--terracotta);
+}
+
+.page-intro > p:last-child {
+  max-width: 560px;
+}
+
+.book-categories {
+  padding: 55px 12% 85px;
+  border-top: 1px solid var(--border);
+}
+
+.book-categories h2,
+.bookshelf-note h2 {
+  font-size: clamp(30px, 4vw, 42px);
+  margin: 15px 0 35px;
+}
+
+.book-category {
+  padding: 28px 0;
+  border-top: 1px solid var(--border);
+  display: grid;
+  grid-template-columns: 1fr 2fr 2fr;
+  align-items: center;
+  gap: 25px;
+}
+
+.category-number {
+  color: var(--olive);
+  font-size: 11px;
+  letter-spacing: 1.5px;
+}
+
+.book-category h3 {
+  font-size: 25px;
+  margin: 0;
+}
+
+.book-category p {
+  margin: 0;
+  max-width: 340px;
+}
+
+.bookshelf-note {
+  background: #EAE3D6;
+  padding: 65px 12%;
+}
+
+.bookshelf-note h2 {
+  margin-bottom: 15px;
+}
+
+.bookshelf-note > p:not(.eyebrow) {
+  max-width: 540px;
+}
+
+.text-link {
+  display: inline-block;
+  color: var(--terracotta);
+  margin-top: 15px;
+  text-decoration: none;
+  border-bottom: 1px solid var(--terracotta);
+  padding-bottom: 4px;
+}
+
+@media (max-width: 650px) {
+  .page-intro,
+  .book-categories,
+  .bookshelf-note {
+    padding-left: 7%;
+    padding-right: 7%;
+  }
+
+  .book-category {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
 }
