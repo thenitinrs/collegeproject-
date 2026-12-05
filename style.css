@@ -293,3 +293,86 @@ footer {
     gap: 12px;
   }
 }
+
+/* Reading Room page */
+
+.programme-dates {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 9px 14px;
+  border: 1px solid var(--terracotta);
+  color: var(--terracotta);
+  font-size: 11px;
+  letter-spacing: 1.5px;
+}
+
+.programme-intro {
+  padding: 65px 12%;
+  background: #EAE3D6;
+}
+
+.programme-intro h2,
+.programme-schedule h2,
+.programme-ending h2 {
+  font-size: clamp(32px, 4vw, 46px);
+  line-height: 1.2;
+  margin: 15px 0 20px;
+}
+
+.programme-intro > p:last-child {
+  max-width: 650px;
+}
+
+.programme-schedule {
+  padding: 70px 12% 85px;
+}
+
+.programme-month {
+  padding: 30px 0;
+  border-top: 1px solid var(--border);
+  max-width: 760px;
+}
+
+.programme-month > span,
+.event-type {
+  color: var(--olive);
+  font-size: 11px;
+  letter-spacing: 1.5px;
+}
+
+.programme-month h3 {
+  font-size: 29px;
+  margin: 12px 0;
+}
+
+.programme-month > p:not(.event-type) {
+  max-width: 600px;
+}
+
+.event-type {
+  margin-top: 20px;
+}
+
+.programme-ending {
+  padding: 70px 12%;
+  background: #EAE3D6;
+}
+
+.programme-ending > p:not(.eyebrow):not(.small-note) {
+  max-width: 560px;
+}
+
+.small-note {
+  margin-top: 35px;
+  color: #68645B;
+  font-size: 12px;
+}
+
+@media (max-width: 650px) {
+  .programme-intro,
+  .programme-schedule,
+  .programme-ending {
+    padding-left: 7%;
+    padding-right: 7%;
+  }
+}
